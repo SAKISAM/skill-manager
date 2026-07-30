@@ -1,0 +1,34 @@
+{
+  "schema_version": "skill-manager.tags.v1",
+  "categories": [
+    "Content",
+    "Publishing",
+    "Web",
+    "Health",
+    "Productivity",
+    "Engineering"
+  ],
+  "skills": {
+    "d7647a7dc1a445fe": {
+      "name": "defuddle",
+      "category": "Web",
+      "tags": ["web cleanup", "markdown", "article extraction"],
+      "priority": "high",
+      "last_used_at": "2026-07-01"
+    },
+    "37a1621b652d3c88": {
+      "name": "scientific-fat-loss",
+      "category": "Health",
+      "tags": ["weight management", "nutrition", "habits"],
+      "priority": "medium",
+      "last_used_at": "2026-06-15"
+    },
+    "c009700cc68e398b": {
+      "name": "sync-article-platforms",
+      "category": "Publishing",
+      "tags": ["distribution", "draft boxes", "multi-platform"],
+      "priority": "medium",
+      "last_used_at": "2026-05-20"
+    }
+  }
+}

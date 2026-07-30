@@ -1,0 +1,11 @@
+inventory.json
+plan.json
+restore-plan.json
+skill-tags.json
+skill-manager/tags.json
+docs/skill-dashboard.html
+spikes/
+PROGRESS.md
+IMPLEMENTATION_GOAL.md
+BLOCKED.md
+.DS_Store

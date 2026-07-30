@@ -1,0 +1,12 @@
+[
+  { "id": "wechat-cn", "query": "写一篇公众号文章，带开头和结构", "expected_primary": "wechat-writer" },
+  { "id": "web-en", "query": "extract clean markdown from a web page URL", "expected_primary": "web-markdown" },
+  { "id": "fatloss-cn", "query": "科学减脂，帮我做热量缺口和饮食计划", "expected_primary": "scientific-fat-loss" },
+  { "id": "x-publish-cn", "query": "把中文文章改成英文 X 推文并发布", "expected_primary": "english-x-publisher" },
+  { "id": "valid-govern", "query": "disable a valid fixture skill safely", "expected_primary": "valid-skill" },
+  { "id": "compat", "query": "check compatibility metadata for codex", "expected_primary": "compat-skill" },
+  { "id": "claude", "query": "Claude Code disable model invocation extension", "expected_primary": "claude-extension" },
+  { "id": "link", "query": "find markdown links in code blocks", "expected_primary": "code-link-skill" },
+  { "id": "duplicate", "query": "detect duplicate skill copies", "expected_primary": "duplicate-skill" },
+  { "id": "yaml", "query": "safe inventory governance fixture", "expected_primary": "valid-skill" }
+]

@@ -1,0 +1,7 @@
+{
+  "theme": "keep-me",
+  "skillOverrides": {
+    "valid-skill": "on",
+    "unrelated-skill": "on"
+  }
+}

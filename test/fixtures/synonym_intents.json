@@ -1,0 +1,6 @@
+[
+  { "id": "html-to-md", "query": "clean up an HTML article into md without menus", "expected_primary": "web-markdown" },
+  { "id": "weight-management", "query": "做一个体重管理和蛋白质热量计划", "expected_primary": "scientific-fat-loss" },
+  { "id": "twitter-pictures", "query": "share a long post on twitter with pictures", "expected_primary": "english-x-publisher" },
+  { "id": "public-account-draft", "query": "帮我起草一篇微信公号长文", "expected_primary": "wechat-writer" }
+]

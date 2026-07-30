@@ -1,0 +1,7 @@
+[
+  { "id": "clean-body", "query": "strip the clutter and keep the readable body", "expected_primary": "defuddle" },
+  { "id": "weekly-weight", "query": "help me manage my weight week by week", "expected_primary": "scientific-fat-loss" },
+  { "id": "x-timeline", "query": "send this long-form markdown to my x timeline", "expected_primary": "baoyu-post-to-x" },
+  { "id": "draft-boxes", "query": "put this finished piece into several draft boxes", "expected_primary": "sync-article-platforms" },
+  { "id": "tidy-md", "query": "tidy up the headings and frontmatter in this md file", "expected_primary": "baoyu-format-markdown" }
+]
